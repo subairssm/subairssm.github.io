@@ -23,9 +23,16 @@ nav{display:flex;flex-wrap:wrap;gap:0 22px;padding-block:12px}nav a{color:inheri
 .hi{flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:72px}.hi>*{max-width:400px}.hi p{font-size:19px;margin:20px 0 24px}.hi .ml{font-size:26px;font-weight:550;margin:10px 0 0}.hi .btn{align-self:flex-start;background:#0b4fc0;color:#fff}
 @media(max-width:1000px){header{min-height:0}.bg{order:3}.hi{padding-block:20px 0}.hi>*{max-width:52ch}.bg{position:static;height:auto;aspect-ratio:1/1;max-height:760px;object-position:50% 40%;margin-top:8px;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}}
 </style>
-<header id="top"><picture style="display:contents"><source media="(min-width:1001px)" srcset="photos/hero-wide.jpg"><img class="bg" src="photos/hero-tall.jpg" alt="Subair P. Mohammed smiling with open hands"></picture>
-<div class="w"><nav aria-label="Main"><a href="#topics">Topics</a><a href="#sessions">Sessions</a><a href="#about">About</a><a href="#record">Qualifications</a><a href="#contact">Contact</a></nav></div>
-<div class="w hi"><h1>Subair P. Mohammed</h1><p class="ml" lang="ml">സുബൈർ പി. മുഹമ്മദ്</p><p>Personal development coach and soft skills trainer from Kerala. I work with students, teachers, parents and staff on how they think, speak and work together.</p><a class="btn" href="#contact">Invite me for a session</a></div></header>
+<style>
+.mast{background:#fff;color:#2b1a12;text-align:center;padding:clamp(16px,2vw,26px) 16px}.mast h1{font-size:clamp(36px,5.4vw,70px)}.mast p{font-size:clamp(20px,2vw,27px);font-weight:550;margin-top:8px;color:#6a5144}
+nav.menu{position:sticky;top:0;z-index:5;justify-content:center;gap:0 clamp(14px,2.6vw,34px);padding:4px 16px;background:#2b1a12;color:#fff;border-block:3px solid #ffcb96}nav.menu a:hover{color:#ffcb96;text-decoration:none}nav.menu :focus-visible{outline-color:#ffcb96}
+html:root{scroll-padding-top:70px}.hi h2{font-size:clamp(30px,3.6vw,46px)}
+@media(max-width:640px){nav.menu{position:static;gap:0 18px}html:root{scroll-padding-top:12px}}
+</style>
+<div class="mast" id="top"><h1>Subair P. Mohammed</h1><p lang="ml">സുബൈർ പി. മുഹമ്മദ്</p></div>
+<nav class="menu" aria-label="Main menu"><a href="#top">Home</a><a href="#topics">Topics</a><a href="#sessions">Sessions</a><a href="#about">About</a><a href="#record">Qualifications</a><a href="#contact">Contact</a></nav>
+<header><picture style="display:contents"><source media="(min-width:1001px)" srcset="photos/hero-wide.jpg"><img class="bg" src="photos/hero-tall.jpg" alt="Subair P. Mohammed smiling with open hands"></picture>
+<div class="w hi"><h2>Personal development coach and soft skills trainer from Kerala</h2><p>I work with students, teachers, parents and staff on how they think, speak and work together.</p><a class="btn" href="#contact">Invite me for a session</a></div></header>
 
 <style>
 .tp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 72px;align-items:center}.ring{width:100%;max-width:520px;margin:auto}
